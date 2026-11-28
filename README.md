@@ -1,3 +1,86 @@
+cenote_core_architecture_spec.md (v2)---
+title: cenote_core_architecture_spec_v2
+domain: mad-works-architecture
+status: updated-spec
+cross_reference: Crystal-Bell/cenote-core, Crystal-Bell/mad-works-chapters, M.A.D. WORKS System Etc.
+---
+
+# Cenote Core Architecture Specification (v2)
+
+## 1. Dwelling Topology & Spatial Flow
+* **Circular Donut Circulation:** Continuous, non-cubical floor plan supporting uninterrupted pacing and movement across zones without rigid box dead ends.
+* **Vertical Spine (DNA Helix / Redwood Nexus):** Centralized vertical spine tying lower and upper levels together, anchoring stair transit and vertical utility runs.
+* **Spatial Expansion Beyond Entry:** A compact inner threshold opens into a high-volume interior with expanded vertical sightlines and full-spectrum crown molding wall-wash illumination.
+* **Public vs. Private Separation:** Visitors, valley collaborators, and builders can step into functional building and prototyping space via **The Forge** without passing through private living and sleeping areas.
+
+## 2. Entryway Threshold & Glass Block Configuration
+* **Weather-Resilient Exterior Entry:** No glass block faces raw exterior weather. The outer threshold handles outdoor air, wind, and moisture directly, paired with an outer half bath tucked into the entry pocket for immediate cleanup prior to moving deeper inside.
+* **Interior-Facing Glass Block:** The half-wall glass block sits on the **inside** of the entry threshold, diffusing light and preserving translucent sightlines into the main floor while shielding the exterior sill from weather exposure.
+
+## 3. Main Floor Wings & Quadruple Sliding Door to The Forge
+* **Left Wing (Dining, Haptic Table & Kitchen Line):** Anchored by the dining area and haptic table, leading cleanly along the hallway and kitchen line.
+* **Right Wing (Sunken Living Room & 3D Redwood Projection Wall):** Stepped down into a quieter acoustic zone with zoned audio, a 3D sculpted redwood tree relief wall near the projection/stair edge, and baffled wall geometry with Clyde.
+* **Quadruple-Panel Sliding Door to The Forge:** Along the hallway where the kitchen meets the lounge edge, a solid wall is replaced by a **quadruple-panel sliding door mechanism** on a track.
+  * Opens directly into **The Forge** as a dedicated functional space for building, testing, and prototyping.
+  * Keeps guests and project work separated from the sleeping loft and quiet living loop.
+  * Preserves exterior garden beds, water stages, and outer site features on the outer structure without crowding interior living zones.
+
+## 4. Upper Level: Half-Loft / Half-Catwalk Loop
+* **Elevated Catwalk Span:** Runs above the baffled wall zone with Clyde and over the entryway, haptic table, and interior glass block wall toward the kitchen and loft.
+* **Single Bedroom & Living-Wall Bathroom:** Located upstairs, with the living-wall bathroom echoing the lower-level biophilic and water balance.
+* **Continuous Return Path:** Walking through the bedroom with the central core on the right returns smoothly to the upper circuit, completing the half-loft / half-catwalk loop.
+
+## 5. JSON Schema & 2D SVG Blueprint Alignment
+* **Units:** World coordinates use meters (`1 unit = 1 meter`) for direct WebXR alignment and clean metric/imperial schematic export.
+* **Element Types & Zones:** Supports `glass-block-wall`, `half-bath`, `haptic-table`, `couch`, `stone-wall`, `helix-core`, `catwalk`, and `quadruple-sliding-door` across `threshold-airlock`, `left-dining-kitchen`, `right-sunken-living`, `central-helix-core`, `upper-loft-catwalk`, and `the-forge`.
+title: cenote_core_architecture_spec_v2
+domain: mad-works-architecture
+status: updated-spec-inline
+cross_reference: Crystal-Bell/cenote-core, Crystal-Bell/mad-works-chapters, M.A.D. WORKS System Etc.
+
+Google Drive could not save a new file because your Drive storage quota is exceeded, so here is the updated cenote_core_architecture_spec.md (v2) ready for you to copy directly into your repository or document.
+Updated Architecture Spec (cenote_core_architecture_spec.md — v2)
+---
+title: cenote_core_architecture_spec_v2
+domain: mad-works-architecture
+status: updated-spec
+cross_reference: Crystal-Bell/cenote-core, Crystal-Bell/mad-works-chapters, M.A.D. WORKS System Etc.
+---
+
+# Cenote Core Architecture Specification (v2)
+
+## 1. Dwelling Topology & Spatial Flow
+* **Circular Donut Circulation:** Continuous, non-cubical floor plan supporting uninterrupted pacing and movement across zones without rigid box dead ends.
+* **Vertical Spine (DNA Helix / Redwood Nexus):** Centralized vertical spine tying lower and upper levels together, anchoring stair transit and vertical utility runs.
+* **Spatial Expansion Beyond Entry:** A compact inner threshold opens into a high-volume interior with expanded vertical sightlines and full-spectrum crown molding wall-wash illumination.
+* **Public vs. Private Separation:** Visitors, valley collaborators, and builders can step into functional building and prototyping space via **The Forge** without passing through private living and sleeping areas.
+
+## 2. Entryway Threshold & Glass Block Configuration
+* **Weather-Resilient Exterior Entry:** No glass block faces raw exterior weather. The outer threshold handles outdoor air, wind, and moisture directly, paired with an outer half bath tucked into the entry pocket for immediate cleanup prior to moving deeper inside.
+* **Interior-Facing Glass Block:** The half-wall glass block sits on the **inside** of the entry threshold, diffusing light and preserving translucent sightlines into the main floor while shielding the exterior sill from weather exposure.
+
+## 3. Main Floor Wings & Quadruple Sliding Door to The Forge
+* **Left Wing (Dining, Haptic Table & Kitchen Line):** Anchored by the dining area and haptic table, leading cleanly along the hallway and kitchen line.
+* **Right Wing (Sunken Living Room & 3D Redwood Projection Wall):** Stepped down into a quieter acoustic zone with zoned audio, a 3D sculpted redwood tree relief wall near the projection/stair edge, and baffled wall geometry with Clyde.
+* **Quadruple-Panel Sliding Door to The Forge:** Along the hallway where the kitchen meets the lounge edge, a solid wall is replaced by a **quadruple-panel sliding door mechanism** on a track.
+  * Opens directly into **The Forge** as a dedicated functional space for building, testing, and prototyping.
+  * Keeps guests and project work separated from the sleeping loft and quiet living loop.
+  * Preserves exterior garden beds, water stages, and outer site features on the outer structure without crowding interior living zones.
+
+## 4. Upper Level: Half-Loft / Half-Catwalk Loop
+* **Elevated Catwalk Span:** Runs above the baffled wall zone with Clyde and over the entryway, haptic table, and interior glass block wall toward the kitchen and loft.
+* **Single Bedroom & Living-Wall Bathroom:** Located upstairs, with the living-wall bathroom echoing the lower-level biophilic and water balance.
+* **Continuous Return Path:** Walking through the bedroom with the central core on the right returns smoothly to the upper circuit, completing the half-loft / half-catwalk loop.
+
+## 5. JSON Schema & 2D SVG Blueprint Alignment
+* **Units:** World coordinates use meters (`1 unit = 1 meter`) for direct WebXR alignment and clean metric/imperial schematic export.
+* **Element Types & Zones:** Supports `glass-block-wall`, `half-bath`, `haptic-table`, `couch`, `stone-wall`, `helix-core`, `catwalk`, and `quadruple-sliding-door` across `threshold-airlock`, `left-dining-kitchen`, `right-sunken-living`, `central-helix-core`, `upper-loft-catwalk`, and `the-forge`.
+
+Key Changes From v1
+ * Entryway Glass Block Moved Inside: Removed exterior-facing glass block exposure; placed the glass block on the inside of the entry behind the weather-facing threshold and outer half bath.
+ * Quadruple Sliding Door to The Forge: Added a four-panel sliding door along the kitchen/lounge hallway into The Forge so builders and visitors have a dedicated prototyping space separate from private sleeping/living zones and outer garden/site features.
+#mad-works #cenote-core #architecture-spec #the-forge #quadruple-sliding-door
+Cross-Reference: Crystal-Bell GitHub Archive (cenote-core, mad-works-chapters), M.A.D. WORKS System Etc. Notebook.
 ---
 id: cenote-core
 domain: Biophilic Infrastructure / Sovereign Habitat
